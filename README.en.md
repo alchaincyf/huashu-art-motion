@@ -14,9 +14,11 @@ Let your coding agent turn art styles into paintings that move.
 npx skills add alchaincyf/huashu-art-motion
 ```
 
-[Watch animations](#animation-showcase) · [Explore styles](#see-the-results) · [Get started](#whats-included) · [Download full demos](https://github.com/alchaincyf/huashu-art-motion/releases/latest)
+[Watch animations](#animation-showcase) · [Explore styles](#see-the-results) · [Get started](#whats-included) · [Download full demos](https://github.com/alchaincyf/huashu-art-motion/releases/tag/v1.0.0)
 
 </div>
+
+> 🌐 **Official Guide, Examples & Quick Install**: [English Guide →](https://www.huasheng.ai/en/skills/huashu-art-motion/?utm_source=github&utm_medium=readme&utm_campaign=huashu-art-motion) | [中文指南 →](https://www.huasheng.ai/skills/huashu-art-motion/?utm_source=github&utm_medium=readme&utm_campaign=huashu-art-motion)
 
 The skill instructions and most reference documents are in Chinese. This README provides an English guide; it does not translate the installed skill itself.
 
@@ -54,7 +56,7 @@ Inside Van Gogh's *Wheat Field with Cypresses*, brushstroke directions come from
 <td width="50%"><img src="assets/showcase/clawd-dawn.gif" alt="At dawn, Clawd poses inside a picture frame while the guard sets down a coffee; Clawd blinks once" width="100%" /><br/>Dawn · Posing as an exhibit, with one blink</td>
 </tr></table>
 
-The darkness is rendered as a charcoal night scene; color appears only where the flashlight shines. The five paintings Clawd enters—by Van Gogh, Seurat, Vermeer, Rembrandt, and Leutze—are CC0 originals from The Met's Open Access collection, redrawn in code using each painter's brushwork. Find the full film in [Releases](https://github.com/alchaincyf/huashu-art-motion/releases/latest), with [clip timestamps and notes](assets/showcase/clawd-clips.md).
+The darkness is rendered as a charcoal night scene; color appears only where the flashlight shines. The five paintings Clawd enters—by Van Gogh, Seurat, Vermeer, Rembrandt, and Leutze—are CC0 originals from The Met's Open Access collection, redrawn in code using each painter's brushwork. Find the full film in [Releases](https://github.com/alchaincyf/huashu-art-motion/releases/tag/v1.0.0), with [clip timestamps and notes](assets/showcase/clawd-clips.md).
 
 ### Huashu walks through famous paintings
 
@@ -77,7 +79,7 @@ One frame from each of 35 animated demos: the same girl, orange-and-white cat, a
 
 The shared composition is part of the art-history speedrun: styles change while the scene stays the same. It is not a prescribed composition for these styles. For a new subject, design a new composition rather than reusing this room.
 
-👉 [Download the all-style demo (MP4)](https://github.com/alchaincyf/huashu-art-motion/releases/latest)
+👉 [Download the all-style demo (MP4)](https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4)
 
 The long-scroll demo follows a character walking from left to right. At each boundary, both the world and the character change art style. The repository includes three sample worlds: Egyptian murals → Monet's *Japanese Bridge* → 8-bit.
 

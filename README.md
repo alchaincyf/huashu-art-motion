@@ -14,9 +14,11 @@
 npx skills add alchaincyf/huashu-art-motion
 ```
 
-[看动画](#动画样片) · [看风格](#看效果) · [开始使用](#里面有什么) · [下载完整样片](https://github.com/alchaincyf/huashu-art-motion/releases/latest)
+[看动画](#动画样片) · [看风格](#看效果) · [开始使用](#里面有什么) · [下载完整样片](https://github.com/alchaincyf/huashu-art-motion/releases/tag/v1.0.0)
 
 </div>
+
+> 🌐 **官方图文指南 & 安装速查**：[中文指南 →](https://www.huasheng.ai/skills/huashu-art-motion/?utm_source=github&utm_medium=readme&utm_campaign=huashu-art-motion) ｜ [English Guide →](https://www.huasheng.ai/en/skills/huashu-art-motion/?utm_source=github&utm_medium=readme&utm_campaign=huashu-art-motion)
 
 ## 动态
 
@@ -52,7 +54,7 @@ Claude Code 的像素吉祥物 Clawd 从保安电脑的终端里蹦出来，打�
 <td width="50%"><img src="assets/showcase/clawd-dawn.gif" alt="天亮，Clawd在画框里装展品，保安的手放下咖啡，Clawd眨了一下眼" width="100%" /><br/>天亮 · 装成展品眨一下眼</td>
 </tr></table>
 
-暗处是炭笔夜景，只有手电照到的地方显出颜色；入画的五幅（梵高、修拉、维米尔、伦勃朗、勒茨）都是大都会开放获取的CC0原作，按各自画家的笔法用代码重画。完整成片在[Releases](https://github.com/alchaincyf/huashu-art-motion/releases/latest)，[片段时间点与说明](assets/showcase/clawd-clips.md)。
+暗处是炭笔夜景，只有手电照到的地方显出颜色；入画的五幅（梵高、修拉、维米尔、伦勃朗、勒茨）都是大都会开放获取的CC0原作，按各自画家的笔法用代码重画。完整成片在[Releases](https://github.com/alchaincyf/huashu-art-motion/releases/tag/v1.0.0)，[片段时间点与说明](assets/showcase/clawd-clips.md)。
 
 ### 花叔穿越名画
 
@@ -75,7 +77,7 @@ Claude Code 的像素吉祥物 Clawd 从保安电脑的终端里蹦出来，打�
 
 注意：这 35 格用的是同一个构图，那是艺术史速通片的机制（风格在变、场景不变），不是这些风格的构图。做新题材要为题材重新构图，别把这间屋搬过去。
 
-👉 [下载全风格样片（MP4）](https://github.com/alchaincyf/huashu-art-motion/releases/latest)
+👉 [下载全风格样片（MP4）](https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4)
 
 长卷穿越片：一个人从左走到右，跨过边界的那一刻，世界和他自己的画风一起换（下图是收进仓库的 3 段示范：埃及壁画 → 莫奈《日本桥》→ 8-bit）：
 

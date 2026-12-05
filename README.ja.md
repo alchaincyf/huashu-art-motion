@@ -14,7 +14,7 @@
 npx skills add alchaincyf/huashu-art-motion
 ```
 
-[アニメーションを見る](#アニメーション作品例) · [スタイルを見る](#効果を見る) · [はじめる](#含まれるもの) · [完全版デモをダウンロード](https://github.com/alchaincyf/huashu-art-motion/releases/latest)
+[アニメーションを見る](#アニメーション作品例) · [スタイルを見る](#効果を見る) · [はじめる](#含まれるもの) · [完全版デモをダウンロード](https://github.com/alchaincyf/huashu-art-motion/releases/tag/v1.0.0)
 
 </div>
 
@@ -54,7 +54,7 @@ Claude Code のピクセルマスコット Clawd が、警備員のパソコン�
 <td width="50%"><img src="assets/showcase/clawd-dawn.gif" alt="夜明け、警備員がコーヒーを置く横で Clawd が額縁の中でポーズを取り、一度だけまばたきする" width="100%" /><br/>夜明け · 展示品のふりをして、一度だけまばたき</td>
 </tr></table>
 
-暗闇は木炭画風の夜景としてレンダリングされ、懐中電灯が照らした部分にだけ色が現れます。Clawd が入り込む5枚の絵画（ゴッホ、スーラ、フェルメール、レンブラント、ロイツェ）は、メトロポリタン美術館の Open Access コレクションに含まれる CC0 の原画で、それぞれの画家の筆致を使ってコードで描き直されています。完全版の映像は [Releases](https://github.com/alchaincyf/huashu-art-motion/releases/latest) に、[クリップのタイムスタンプと解説](assets/showcase/clawd-clips.md)とあわせて掲載しています。
+暗闇は木炭画風の夜景としてレンダリングされ、懐中電灯が照らした部分にだけ色が現れます。Clawd が入り込む5枚の絵画（ゴッホ、スーラ、フェルメール、レンブラント、ロイツェ）は、メトロポリタン美術館の Open Access コレクションに含まれる CC0 の原画で、それぞれの画家の筆致を使ってコードで描き直されています。完全版の映像は [Releases](https://github.com/alchaincyf/huashu-art-motion/releases/tag/v1.0.0) に、[クリップのタイムスタンプと解説](assets/showcase/clawd-clips.md)とあわせて掲載しています。
 
 ### 花叔、名画の中を歩く
 
@@ -77,7 +77,7 @@ Claude Code のピクセルマスコット Clawd が、警備員のパソコン�
 
 共通の構図は「アート史スピードラン」の一部であり、場面はそのままにスタイルだけが変わります。これらのスタイルに決められた構図ではありません。新しい題材では、この部屋を使い回すのではなく、新しい構図を設計してください。
 
-👉 [全スタイルのデモをダウンロード（MP4）](https://github.com/alchaincyf/huashu-art-motion/releases/latest)
+👉 [全スタイルのデモをダウンロード（MP4）](https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4)
 
 長巻（ロングスクロール）デモでは、キャラクターが左から右へ歩いていきます。境界を越えるたびに、世界とキャラクターの両方のアートスタイルが変わります。リポジトリには3つのサンプル世界が含まれています：エジプトの壁画 → モネの『日本の橋』 → 8ビット。
 

@@ -14,7 +14,7 @@ Biarkan coding agent Anda menulis gaya seni menjadi lukisan yang bergerak.
 npx skills add alchaincyf/huashu-art-motion
 ```
 
-[Lihat animasi](#cuplikan-animasi) · [Lihat gaya](#hasilnya) · [Mulai memakai](#isi-repo) · [Unduh cuplikan lengkap](https://github.com/alchaincyf/huashu-art-motion/releases/latest)
+[Lihat animasi](#cuplikan-animasi) · [Lihat gaya](#hasilnya) · [Mulai memakai](#isi-repo) · [Unduh cuplikan lengkap](https://github.com/alchaincyf/huashu-art-motion/releases/tag/v1.0.0)
 
 </div>
 
@@ -52,7 +52,7 @@ Melompat ke dalam *Wheat Field with Cypresses* karya Van Gogh: arah sapuan kuas 
 <td width="50%"><img src="assets/showcase/clawd-dawn.gif" alt="Fajar tiba, Clawd menyamar sebagai pajangan di dalam bingkai, tangan satpam meletakkan kopi, Clawd berkedip sekali" width="100%" /><br/>Fajar · menyamar jadi pajangan dan berkedip sekali</td>
 </tr></table>
 
-Bagian gelap berupa pemandangan malam gaya arang, warna hanya muncul di tempat yang tersorot senter. Lima lukisan yang dimasuki (Van Gogh, Seurat, Vermeer, Rembrandt, Lenz) semuanya karya asli open access CC0 dari The Met, digambar ulang dengan kode mengikuti teknik tiap pelukisnya. Film lengkap ada di [Releases](https://github.com/alchaincyf/huashu-art-motion/releases/latest); [titik waktu klip dan keterangan](assets/showcase/clawd-clips.md).
+Bagian gelap berupa pemandangan malam gaya arang, warna hanya muncul di tempat yang tersorot senter. Lima lukisan yang dimasuki (Van Gogh, Seurat, Vermeer, Rembrandt, Lenz) semuanya karya asli open access CC0 dari The Met, digambar ulang dengan kode mengikuti teknik tiap pelukisnya. Film lengkap ada di [Releases](https://github.com/alchaincyf/huashu-art-motion/releases/tag/v1.0.0); [titik waktu klip dan keterangan](assets/showcase/clawd-clips.md).
 
 ### Huashu menembus lukisan-lukisan terkenal
 
@@ -75,7 +75,7 @@ Satu frame dari masing-masing 35 cuplikan: gadis yang sama, kucing oranye-putih 
 
 Perhatian: 35 kotak ini memakai komposisi yang sama. Itu mekanisme film kilat sejarah seni (gaya berganti, adegan tetap), bukan komposisi khas gaya-gaya tersebut. Untuk topik baru, susun ulang komposisi sesuai topiknya; jangan memindahkan ruangan ini begitu saja.
 
-👉 [Unduh cuplikan semua gaya (MP4)](https://github.com/alchaincyf/huashu-art-motion/releases/latest)
+👉 [Unduh cuplikan semua gaya (MP4)](https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4)
 
 Film gulungan panjang: seorang tokoh berjalan dari kiri ke kanan, dan begitu melewati batas, dunia dan gaya lukisnya ikut berganti (gambar di bawah adalah 3 segmen contoh yang disertakan di repo: lukisan dinding Mesir → *Japanese Footbridge* Monet → piksel 8-bit):
 
