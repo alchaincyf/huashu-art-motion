@@ -504,7 +504,7 @@
     "scripts/key_split.py": "889759cd6b5353b4d48d34faf3878682890e06ca79887c9ade9be401b7359f86",
     "scripts/koubo.py": "7837507e6bf02b20f8aa63efdc881c8de0d5de775b4bf31a1040bd3824348494",
     "scripts/qa.py": "b243900f0b91c246a297b81509b801c35b2b83c6f9a62b7adb68e3b217c34ee0",
-    "scripts/storyboard_lint.py": "fadf90d645d45d9584f635a6bb908eddbfa55d5422d615f09efecddae3003d73",
+    "scripts/storyboard_lint.py": "562979586bb66de54f2063ef1169743cec0d43bed045a0f07c92c6a901112d59",
     "scripts/subzone_gate.py": "8641a3b1b38ac28c1562e454a0e370f36a73d1a0c79cddf36175c7444a9c1598",
     "scripts/voice_review.py": "c7c546079ae4d25682a1f2794fda2fed08206ab2bd708875bfe480ac0b4098b2",
     "tests/fixtures/y4_storytime_test_frames.json": "97fe2a512d57afb456dfddd261eefba89731c25f7af0b38383ff70ad6adf8b61",
@@ -518,7 +518,7 @@
     "tests/test_local_server.py": "b775a60c86c4a0914d67c4cfb7cb37256a447db700bfdba146a2db3704ea83ff",
     "tests/test_portrait_stage_centers.cjs": "17a63648a9fb9faa86f8607cbf242e1015e9a407c4b031656ad549f50c3cac4d",
     "tests/test_release.py": "a190d8825e23f6204263f3d00d6728bf709586bc178c980d53244a82ef198b41",
-    "tests/test_storyboard_lint.py": "fa22b169d3766852171d3b401366797464e2dd5375bac486f5e1e824cc886096",
+    "tests/test_storyboard_lint.py": "e031bc26ba8c73f1b0de1972373a15458d2970a23edd98478fd6bfd0d18d5355",
     "tests/test_voice_review.py": "044576ad2b4d73dd745cbc63336bc7780a08fe5df566dcf69ada2f4a4136db99"
   }
 }

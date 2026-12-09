@@ -259,6 +259,17 @@ class StyleLock(unittest.TestCase):
         res = self.lint("画风：海军蓝平涂\n色板：#0D1B2A #16293D #EEF3F6 #5CC8E0\n角色：无\n\n")   # 海军蓝色相约 210°，不算
         self.assertNotIn("⑬色板", {t for t, _ in self.red(res)})
 
+    def test_bright_blue_purple_palette(self):
+        # 禁区只按色相 225°–300°、饱和度 ≥0.30 判（references/色板.md「先说禁区」），没有亮度上限：
+        # indigo/violet 这类高亮度蓝紫正是最容易被读成「AI 做的」的渐变底色，同样要报。
+        for hx in ("6366F1", "8B5CF6", "7C3AED", "A5B4FC"):
+            self.assertTrue(SL.blue_purple_hex(hx), hx)
+        res = self.lint("画风：扁平插画\n色板：#6366F1 #F8FAFC #111827\n角色：无\n\n")
+        whats = [w for t, w in self.red(res) if t == "⑬色板"]
+        self.assertTrue(whats and "#6366F1" in whats[0], whats)
+        res = self.lint("画风：扁平插画\n色板：#8B5CF6 #FFFFFF #0F172A\n角色：无\n\n")
+        self.assertIn("⑬色板", {t for t, _ in self.red(res)})
+
     def test_code_drawn_character(self):
         res = self.lint("画风：扁平插画\n色板：paper\n角色：代码画的Q版小人\n\n")
         self.assertIn("⑭角色", {t for t, _ in self.red(res)})

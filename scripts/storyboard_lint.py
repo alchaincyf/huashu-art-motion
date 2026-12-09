@@ -103,7 +103,7 @@ def blue_purple_hex(h):
     mx, mn = max(r, g, b), min(r, g, b); d = mx - mn
     if d == 0 or mx == 0: return False
     hue = (((g - b) / d) % 6 if mx == r else (b - r) / d + 2 if mx == g else (r - g) / d + 4) * 60
-    return 225 <= hue <= 300 and d / mx >= 0.30 and 0.06 <= mx <= 0.90
+    return 225 <= hue <= 300 and d / mx >= 0.30 and mx >= 0.06
 
 
 def strip_cells(line):
