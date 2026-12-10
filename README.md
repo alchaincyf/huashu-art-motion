@@ -1,198 +1,203 @@
 <div align="center">
 
-**简体中文** | [English](README.en.md) | [Bahasa Indonesia](README.id.md) | [日本語](README.ja.md)
+**English** | [简体中文](README.zh-CN.md) | [Bahasa Indonesia](README.id.md) | [日本語](README.ja.md)
 
-<img src="assets/showcase/hero.png" alt="huashu-art-motion电影画廊：35种艺术风格，9种解说语法" width="100%" />
+<img src="assets/showcase/hero.png" alt="huashu-art-motion film gallery: 35 art styles and 9 explainer animation grammars" width="100%" />
 
-# huashu-art-motion · 艺术动画
+# huashu-art-motion · Art in Motion
 
-让你的coding agent，把艺术风格写成会动的画。
+Let your coding agent turn art styles into paintings that move.
 
-36种艺术风格 · 9种解说语法 · 8种参数化片段 · 口播整片参考代码
+36 art styles · 9 explainer animation grammars · 8 types of parameterized clips · Reference code for narrated films
 
 ```sh
 npx skills add alchaincyf/huashu-art-motion
 ```
 
-[看动画](#动画样片) · [看风格](#看效果) · [开始使用](#里面有什么) · [下载完整样片](https://github.com/alchaincyf/huashu-art-motion/releases/tag/v1.0.0)
+[Watch animations](#animation-showcase) · [Explore styles](#see-the-results) · [Get started](#whats-included) · [Download full demos](https://github.com/alchaincyf/huashu-art-motion/releases/tag/v1.0.0)
 
 </div>
 
-> 🌐 **官方图文指南 & 安装速查**：[中文指南 →](https://www.huasheng.ai/skills/huashu-art-motion/?utm_source=github&utm_medium=readme&utm_campaign=huashu-art-motion) ｜ [English Guide →](https://www.huasheng.ai/en/skills/huashu-art-motion/?utm_source=github&utm_medium=readme&utm_campaign=huashu-art-motion)
->
-> 🔧 **没装过 Claude Code、不会开终端？** 先看 [CoderWithAI 的第1关：装好工具](https://www.coderwithai.top/start/setup?utm_source=github&utm_medium=readme&utm_campaign=huashu-art-motion)；安装时报错，把报错贴进 [报错急救](https://www.coderwithai.top/fix?utm_source=github&utm_medium=readme&utm_campaign=huashu-art-motion) 看人话解释。
+> 🌐 **Guide, Examples & Quick Install**: [English Guide →](https://www.huasheng.ai/en/skills/huashu-art-motion/?utm_source=github&utm_medium=readme&utm_campaign=huashu-art-motion) | [中文指南 →](https://www.huasheng.ai/skills/huashu-art-motion/?utm_source=github&utm_medium=readme&utm_campaign=huashu-art-motion)
 
-## 动态
+The skill instructions and most reference documents are in Chinese. This README provides an English guide; it does not translate the installed skill itself.
 
-- 2026-10：[Open Design](https://github.com/nexu-io/open-design)（nexu-io 出品的开源 AI 设计工作区）的 [motion-design skill](https://github.com/nexu-io/open-design/blob/main/skills/motion-design/SOURCES.md) 把 huashu-art-motion 列为设计来源之一，并在 [skills/huashu-art-motion](https://github.com/nexu-io/open-design/tree/main/skills/huashu-art-motion) 收录了一份适配版，保留了 MIT 许可和上游出处。很高兴这套艺术动画的做法被另一个开源项目用起来，谢谢 Open Design 团队。也欢迎更多项目使用、反馈和贡献。
+## News
 
-## 动画样片
+- 2026-10: [Open Design](https://github.com/nexu-io/open-design), an open-source AI design workspace from nexu-io, lists huashu-art-motion as a design source in its [motion-design skill](https://github.com/nexu-io/open-design/blob/main/skills/motion-design/SOURCES.md) and includes an adapted copy at [skills/huashu-art-motion](https://github.com/nexu-io/open-design/tree/main/skills/huashu-art-motion), with the MIT license and upstream link kept. We're glad to see this approach to art animation used in another open-source project, and thank the Open Design team. More projects, feedback and contributions are welcome.
 
-### 核心案例：花叔闯进超级玛丽
+## Animation showcase
 
-把自己做成像素主角，跑完一整关。砖块、水管、关卡运动与转场用代码完成，人物用生成帧合成；下面直接截自65秒成片。
+### Featured demo: Huashu enters Super Mario
 
-<img src="assets/showcase/mario-claude.gif" alt="花叔顶砖触发会员选择，光标从OpenAI移到Claude，获得星芒道具后变大" width="100%" />
+Turn yourself into a pixel-art hero and play through a whole level. Bricks, pipes, level movement, and transitions are built in code; the character is composited from generated frames. These clips come directly from the 65-second film.
 
-连吃蘑菇都得先选会员：OpenAI，还是Claude？选完Claude，星芒道具落下来，花叔变大。
+<img src="assets/showcase/mario-claude.gif" alt="Huashu hits a brick to open a subscription choice, moves the cursor from OpenAI to Claude, and grows after receiving a starburst power-up" width="100%" />
 
-<table><tr>
-<td width="50%"><img src="assets/showcase/mario-combo.gif" alt="花叔踩下像素敌人，踢出缩成球的敌人撞飞前方角色，接着顶碎砖块" width="100%" /><br/>连踩带踢 · 像素Sam与Dario客串敌人</td>
-<td width="50%"><img src="assets/showcase/mario-pipe.gif" alt="花叔钻进水管，镜头穿过绿色隧道进入金币密室，再用扫描线甩镜返回地面" width="100%" /><br/>钻进水管 · 金币密室与扫描线甩镜</td>
-</tr></table>
-
-这组展示的是成片效果；GIF无声、循环播放。[片段时间点与导出参数](assets/showcase/mario-clips.md)。
-
-### Clawd 博物馆奇妙夜
-
-Claude Code 的像素吉祥物 Clawd 从保安电脑的终端里蹦出来，打着手电夜巡纽约大都会博物馆，再穿过中央公园去自然史博物馆，天亮前赶回来装成展品。98秒，16个场景，无口播，配乐也是代码合成的。
-
-<img src="assets/showcase/clawd-vangogh.gif" alt="Clawd跳进梵高《麦田与柏树》，被重画成厚涂笔触，在麦浪里奔跑" width="100%" />
-
-跳进梵高《麦田与柏树》：笔触方向取自原作的结构张量，Clawd被重画成厚涂。
+Even eating a mushroom requires choosing a subscription: OpenAI or Claude? Choose Claude, and a starburst power-up drops in to make Huashu grow.
 
 <table><tr>
-<td width="50%"><img src="assets/showcase/clawd-trex.gif" alt="霸王龙骨架像猫追激光点一样追着手电光斑扑来扑去" width="100%" /><br/>霸王龙骨架 · 追手电光斑</td>
-<td width="50%"><img src="assets/showcase/clawd-dawn.gif" alt="天亮，Clawd在画框里装展品，保安的手放下咖啡，Clawd眨了一下眼" width="100%" /><br/>天亮 · 装成展品眨一下眼</td>
+<td width="50%"><img src="assets/showcase/mario-combo.gif" alt="Huashu stomps a pixel enemy, kicks its curled-up form into another character, then breaks bricks overhead" width="100%" /><br/>Stomp and kick · Pixel Sam and Dario cameo as enemies</td>
+<td width="50%"><img src="assets/showcase/mario-pipe.gif" alt="Huashu enters a pipe; the camera travels through a green tunnel into a coin chamber, then returns above ground with a scanline whip transition" width="100%" /><br/>Down the pipe · Coin chamber and scanline whip transition</td>
 </tr></table>
 
-暗处是炭笔夜景，只有手电照到的地方显出颜色；入画的五幅（梵高、修拉、维米尔、伦勃朗、勒茨）都是大都会开放获取的CC0原作，按各自画家的笔法用代码重画。完整成片在[Releases](https://github.com/alchaincyf/huashu-art-motion/releases/tag/v1.0.0)，[片段时间点与说明](assets/showcase/clawd-clips.md)。
+These show the finished film. The GIFs are silent and loop. See [clip timestamps and export settings](assets/showcase/mario-clips.md).
 
-### 花叔穿越名画
+### Clawd: Night at the Museum
 
-画里真的会动。下面三段来自同一支穿越短片，场景用代码画，角色用生成帧合成。
+Clawd, Claude Code's pixel mascot, jumps out of the terminal on a security guard's computer, explores New York's Metropolitan Museum of Art with a flashlight, crosses Central Park to the natural history museum, and returns before dawn to pose as an exhibit. The film runs 98 seconds across 16 scenes, with no narration. Its music is synthesized in code too.
 
-<img src="assets/showcase/monet.gif" alt="莫奈日本桥：打水漂，水面泛起涟漪" width="100%" />
+<img src="assets/showcase/clawd-vangogh.gif" alt="Clawd jumps into Van Gogh's Wheat Field with Cypresses, is redrawn with impasto brushstrokes, and runs through the wheat" width="100%" />
 
-日本桥上的一次水漂。
+Inside Van Gogh's *Wheat Field with Cypresses*, brushstroke directions come from the original painting's structure tensor, and Clawd is redrawn in impasto.
 
 <table><tr>
-<td width="50%"><img src="assets/showcase/egypt.gif" alt="古埃及：与圣甲虫互动" width="100%" /><br/>古埃及 · 圣甲虫</td>
-<td width="50%"><img src="assets/showcase/pixel.gif" alt="8-bit：顶方块出金币" width="100%" /><br/>8-bit · 顶出金币</td>
+<td width="50%"><img src="assets/showcase/clawd-trex.gif" alt="A T. rex skeleton pounces after the flashlight spot like a cat chasing a laser pointer" width="100%" /><br/>T. rex skeleton · Chasing the flashlight</td>
+<td width="50%"><img src="assets/showcase/clawd-dawn.gif" alt="At dawn, Clawd poses inside a picture frame while the guard sets down a coffee; Clawd blinks once" width="100%" /><br/>Dawn · Posing as an exhibit, with one blink</td>
 </tr></table>
 
-## 看效果
+The darkness is rendered as a charcoal night scene; color appears only where the flashlight shines. The five paintings Clawd enters—by Van Gogh, Seurat, Vermeer, Rembrandt, and Leutze—are CC0 originals from The Met's Open Access collection, redrawn in code using each painter's brushwork. Find the full film in [Releases](https://github.com/alchaincyf/huashu-art-motion/releases/tag/v1.0.0), with [clip timestamps and notes](assets/showcase/clawd-clips.md).
 
-<img src="assets/全风格总览.jpg" alt="35种艺术风格真实样片总览" width="100%" />
+### Huashu walks through famous paintings
 
-35段样片各取一帧：同一位少女、同一只橘白猫、同一张桌子，从公元前 40000 年的岩洞一路穿到 2026 年。每一段都在动：梵高的星空在转，马赛克的颜色从石块上流过去，水墨晕染把画面带进下一个时代。
+The paintings actually move. These three clips come from the same journey film: scenes are drawn in code, and characters are composited from generated frames.
 
-注意：这 35 格用的是同一个构图，那是艺术史速通片的机制（风格在变、场景不变），不是这些风格的构图。做新题材要为题材重新构图，别把这间屋搬过去。
+<img src="assets/showcase/monet.gif" alt="Monet's Japanese Bridge: a skipping stone sends ripples across the water" width="100%" />
 
-👉 [下载全风格样片（MP4）](https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4)
+Skipping a stone by the Japanese Bridge.
 
-长卷穿越片：一个人从左走到右，跨过边界的那一刻，世界和他自己的画风一起换（下图是收进仓库的 3 段示范：埃及壁画 → 莫奈《日本桥》→ 8-bit）：
+<table><tr>
+<td width="50%"><img src="assets/showcase/egypt.gif" alt="Ancient Egypt: interacting with a scarab beetle" width="100%" /><br/>Ancient Egypt · Scarab beetle</td>
+<td width="50%"><img src="assets/showcase/pixel.gif" alt="8-bit: hitting a block to release a coin" width="100%" /><br/>8-bit · Coins from blocks</td>
+</tr></table>
 
-<img src="assets/长卷穿越_总览.jpg" alt="长卷穿越片示范：埃及壁画、莫奈日本桥、8-bit 像素" width="100%" />
+## See the results
 
-8种解说语法各有一支可运行示范片（下图每镜取一帧）。此外还有第9种「讲解员式财经科普」，提供语法卡和需自备角色的整片代码快照。白板适合跟着口播画关系，Vox适合图形与信息拼贴：
+<img src="assets/全风格总览.jpg" alt="Overview of actual demo frames across 35 art styles" width="100%" />
+
+One frame from each of 35 animated demos: the same girl, orange-and-white cat, and table travel from caves in 40,000 BCE to 2026. Every scene moves: Van Gogh's starry sky turns, mosaic colors flow across stones, and ink washes carry the image into the next era.
+
+The shared composition is part of the art-history speedrun: styles change while the scene stays the same. It is not a prescribed composition for these styles. For a new subject, design a new composition rather than reusing this room.
+
+👉 [Download the all-style demo (MP4)](https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4)
+
+The long-scroll demo follows a character walking from left to right. At each boundary, both the world and the character change art style. The repository includes three sample worlds: Egyptian murals → Monet's *Japanese Bridge* → 8-bit.
+
+<img src="assets/长卷穿越_总览.jpg" alt="Long-scroll demo: Egyptian murals, Monet's Japanese Bridge, and 8-bit pixel art" width="100%" />
+
+Eight explainer animation grammars each have a runnable demo film; the images below show one frame per shot. A ninth, presenter-led finance explainers, includes a grammar card and a full-film code snapshot that requires your own character assets. Whiteboard works well for drawing relationships alongside narration; Vox works well for graphics and information collage.
 
 | | |
 |---|---|
-| <img src="assets/动画语法/y1_kurzgesagt_总览.jpg" alt="Kurzgesagt 风格" /> Kurzgesagt：扁平无描边、尺度穿行 | <img src="assets/动画语法/y2_vox_总览.jpg" alt="Vox 风格" /> Vox：剪报、红线、荧光笔 |
-| <img src="assets/动画语法/y3_whiteboard_总览.jpg" alt="白板风格" /> 白板：笔尖揭开线稿 | <img src="assets/动画语法/t1_3b1b_总览.jpg" alt="3Blue1Brown 风格" /> 3Blue1Brown：一个对象形变成下一个 |
-| <img src="assets/动画语法/y4_storytime_总览.jpg" alt="storytime 风格" /> Storytime：反应特写、笑点停顿 | <img src="assets/动画语法/y5_kinetic_type_总览.jpg" alt="动态文字" /> 动态文字：主词砸进来 |
-| <img src="assets/动画语法/t2_keynote_ui_总览.jpg" alt="发布会风格" /> 发布会：光斑底、毛玻璃卡、大数字 | <img src="assets/动画语法/t3_finance_chart_总览.jpg" alt="财经图表" /> 财经图表：先轴、后数据、只标一件事 |
+| <img src="assets/动画语法/y1_kurzgesagt_总览.jpg" alt="Kurzgesagt style" /> Kurzgesagt: flat shapes without outlines, journeys across scales | <img src="assets/动画语法/y2_vox_总览.jpg" alt="Vox style" /> Vox: clippings, red lines, highlighter marks |
+| <img src="assets/动画语法/y3_whiteboard_总览.jpg" alt="Whiteboard style" /> Whiteboard: a pen tip reveals the line drawing | <img src="assets/动画语法/t1_3b1b_总览.jpg" alt="3Blue1Brown style" /> 3Blue1Brown: one object transforms into the next |
+| <img src="assets/动画语法/y4_storytime_总览.jpg" alt="Storytime style" /> Storytime: reaction close-ups and pauses for jokes | <img src="assets/动画语法/y5_kinetic_type_总览.jpg" alt="Kinetic typography" /> Kinetic type: key words land with impact |
+| <img src="assets/动画语法/t2_keynote_ui_总览.jpg" alt="Keynote presentation style" /> Keynote UI: light spots, frosted-glass cards, large numbers | <img src="assets/动画语法/t3_finance_chart_总览.jpg" alt="Finance charts" /> Finance charts: axes first, then data, with one thing highlighted |
 
 ---
 
-## 能做什么
+## What it can do
 
-| 你说 | 它做 |
+| You ask | It does |
 |---|---|
-| 「复刻这个动画」「拆一下这段」 | 先跑拆解脚本量出转场、节拍网格、每段运动热图，再按机制用代码复刻 |
-| 「做个梵高／莫奈／包豪斯那种的动画」 | 先设计一帧，再让它动起来；36张风格配方卡当起点 |
-| 「用我的口播做一段艺术动画」 | 镜头表 → 定风格 → 世界画布加镜头 → 输出一条画面轨 |
-| 「做一个人穿过一幅幅名画的片子」 | 长卷骨架：每个世界一个段文件，主角一路往右走，跨边界换画风，镜头只进不退 |
-| 「做解说视频的动画段」 | 按口播选语法，喂一份 JSON，出一段时长精确到帧的片段（横竖屏、可透明底） |
-| 「画面里要有人」 | 人交给生图模型出帧，代码负责合成、换帧和材质 |
-| 「配个乐、卡节奏」 | BPM 网格、动机换乐器、结尾音效序列，纯代码合成 |
+| “Recreate this animation” or “Break down this clip” | Runs the breakdown script to measure transitions, a beat grid, and motion heatmaps for each segment, then recreates the underlying mechanisms in code |
+| “Make an animation in the style of Van Gogh, Monet, or Bauhaus” | Designs one frame first, then animates it; 36 style recipe cards provide starting points |
+| “Make an art animation from my narration” | Builds a shot list → chooses styles → adds a camera to a world canvas → outputs a visual track |
+| “Make a film of someone walking through famous paintings” | Uses the long-scroll skeleton: one segment file per world, a hero moving rightward, style changes at boundaries, and a camera that only moves forward |
+| “Make an animated segment for an explainer video” | Chooses a grammar for the narration and renders a JSON spec into a frame-accurate clip, in landscape or portrait, with optional transparency |
+| “I need a person in the scene” | Uses an image-generation model for character frames; code handles compositing, frame changes, and materials |
+| “Add music and time it to the action” | Synthesizes music in code using a BPM grid, motifs passed between instruments, and a closing sequence of sound effects |
 
-交付前有一道数字验收：`qa.py` 量稳定、效率、动感、流畅及文字框景线索，再派一个没参与制作的 agent 只看成片挑问题；最后 `deliver.py` 一条命令交付——成片先过反 PPT 门禁（整片几乎没有镜头内快动作就红灯，不出片），过了才复制成片、写交付说明，说明里的事实由脚本写。
+Before delivery, `qa.py` measures stability, efficiency, motion, smoothness, and cues for text-box framing. An agent that did not make the film then reviews the finished output. Finally, `deliver.py` handles delivery in one command: the film must first pass an anti-slideshow gate. If almost the entire film lacks fast action within shots, delivery is blocked. Once it passes, the script copies the film and writes delivery notes using measured facts.
 
 ---
 
-## 里面有什么
+## What's included
 
-| | 数量 |
+| Component | Quantity / location |
 |---|---|
-| 艺术风格配方卡（参数、母题动作、签名转场、当前短板） | 53张，`references/风格配方/`；其中 38–55 是按原作锚定重做的研究配方（含敦煌壁画） |
-| 对应的场景代码 | 53个，`scripts/engine/scenes/` |
-| 解说动画语法卡 | 9份；其中8种附示范片、参数化片段与示例spec |
-| 口播整片参考代码 | 混合风格、白板、Vox、讲解员；需自备部分素材，详见目录README |
-| 长卷穿越片示范（骨架＋3 段＋角色帧库） | 1 支，`scripts/engine/demos/long_scroll/` |
-| 版面审计与压测（出界／叠字／字太小、竖屏／超长／英文变体、示例回归） | `render.py --audit`、`scripts/clip_lint.py`、`scripts/analyze/stress_clip.py`、`regress_clips.py` |
-| 转场 | 艺术风格签名转场与解说转场，包含淡入、硬切和纸面转场 |
-| 绘画与动画库（笔刷、渲染器、后期、骨架、镜头、图表、排版……） | 17 个，`scripts/engine/lib/` |
-| 方法文档（拆解、机制、一帧先行、纯代码绘制、节奏配乐、角色、长卷……） | 核心12篇，`references/01`–`12`；另有[可选语音指南](references/capabilities.md) |
+| Art-style recipe cards: parameters, motif motion, signature transitions, and current limitations | 36 cards in `references/风格配方/` |
+| Corresponding scene code | 35 scenes in `scripts/engine/scenes/` |
+| Explainer animation grammar cards | 9 cards; 8 include demo films, parameterized clips, and example specs |
+| Reference code for narrated films | Mixed styles, whiteboard, Vox, and presenter-led explainers; some assets must be supplied separately—see the directory READMEs |
+| Long-scroll demo: skeleton, three worlds, and a character frame library | One demo in `scripts/engine/demos/long_scroll/` |
+| Transitions | Art-style signature transitions and explainer transitions, including fades, hard cuts, and paper transitions |
+| Drawing and animation libraries: brushes, renderers, post-processing, skeletons, cameras, charts, typography, and more | 17 libraries in `scripts/engine/lib/` |
+| Method documents: breakdown, mechanisms, frame-first design, code drawing, music and rhythm, characters, long-scroll films, and more | 12 core documents, `references/01`–`12`, plus an [optional voice guide](references/capabilities.md) |
 
-```
+```text
 huashu-art-motion/
-├── SKILL.md                 # 先判断任务，再按表读对应文档
-├── references/              # 01–16方法文档、53张风格配方卡、9张语法卡、正面经验
-├── assets/                  # 总览图（README 用）
+├── SKILL.md                 # Classify the task, then read the relevant documents
+├── references/              # Methods 01–12, 36 style recipes, 9 grammar cards, proven practices
+├── assets/                  # Overview images used in the README
 └── scripts/
-    ├── engine/              # 可整个复制走的动画工程：引擎、转场、库、场景、示范片、片段
-    ├── analyze/breakdown.py # 把参考动画拆成「能写代码的地图」
-    ├── qa.py                # 一键验收
-    ├── film_gate.py         # 成片门禁：量翻页式 PPT 感、查中段空画面（只读 mp4）
-    ├── deliver.py           # 一条命令交付：门禁→复制成片→写交付说明
-    ├── audio/               # 纯代码合成配乐的模板
-    └── font_subset.py ...   # 字体子集、绿幕抠图
+    ├── engine/              # Portable animation project: engine, transitions, libraries, scenes, demos, clips
+    ├── analyze/breakdown.py # Turn a reference animation into a map you can implement in code
+    ├── qa.py                # Run QA in one command
+    ├── film_gate.py         # Detect slideshow-like cuts and empty middle sections; reads MP4 only
+    ├── deliver.py           # Gate → copy the film → write delivery notes
+    ├── audio/               # Templates for music synthesized in code
+    └── font_subset.py ...   # Font subsetting and green-screen removal
 ```
 
-依赖：[uv](https://docs.astral.sh/uv/)、ffmpeg、Playwright Chromium（第一次跑 `uv run --with playwright playwright install chromium`）。试一下：
+Requires [uv](https://docs.astral.sh/uv/), ffmpeg, and Playwright Chromium. Install Chromium before the first render:
+
+```sh
+uv run --with playwright playwright install chromium
+```
+
+Try rendering a frame from the Van Gogh scene or a finance-chart clip:
 
 ```sh
 cd huashu-art-motion
-uv run --with playwright python scripts/engine/render.py --solo 09_postimp --stills 0.3 --out 试渲   # 梵高那一段的一帧
-uv run --with playwright python scripts/engine/render.py --spec scripts/engine/examples/t3_finance_chart.json --out 财经图表.mp4
+uv run --with playwright python scripts/engine/render.py --solo 09_postimp --stills 0.3 --out preview
+uv run --with playwright python scripts/engine/render.py --spec scripts/engine/examples/t3_finance_chart.json --out finance-chart.mp4
 ```
 
 ---
 
-## 背后的故事
+## The story behind it
 
-2026 年 10 月初，我在 X 上看到 Tak（[@cherry_mx_reds](https://x.com/cherry_mx_reds/status/2106095190285144331)）的一支 15 秒动画：一位少女和一只猫穿过 40000 年艺术史，每个时代只有一秒左右，但画里的东西都在动。
+In early October 2026, I saw a 15-second animation on X by Tak ([@cherry_mx_reds](https://x.com/cherry_mx_reds/status/2106095190285144331)): a girl and a cat travel through 40,000 years of art history. Each era lasts only about a second, yet the things inside the paintings keep moving.
 
-我让 Claude 复刻它。第一版是「一张张画之间做转场」，被我否了：原片每个时代可能就一秒，但画里的元素完全是流动的。于是改成先拆解（量转场、拟合节拍网格、看每段哪里在动），再用代码一层层把画画出来、让它动起来。
+I asked Claude to recreate it. The first version just transitioned between still paintings. I rejected it: even when the original spends only a second in an era, the elements within the painting are in motion. So we started with a breakdown—measuring transitions, fitting a beat grid, and checking where each segment moves—then drew and animated the paintings layer by layer in code.
 
-做的过程中我跟它说：「我们不只是为了复刻，我需要你积累经验。」所以这个 skill 里记的不只是代码，还有哪些做法被证明有效（`references/07-正面经验.md`）、每种风格的坑和短板。之后又派了 4 组只读 skill 的 agent 去做它没见过的 20 种风格，把它们各自造的轮子收成统一的库；再加上 8 种 YouTube 解说动画语法，接进了我自己的口播视频管线。最后用同一套东西做了《花叔穿越名画》：23种画风、2分08秒，我从洞穴一路走到 2026，骨架和其中 3 段也收进来了。
-
----
-
-## 致谢
-
-- **Tak（[@cherry_mx_reds](https://x.com/cherry_mx_reds)）** 的《Art History Speedrun》是这个 skill 的起点。16 个艺术时代的场景构图和「少女＋猫穿越」的设定沿用了原片的思路，画面全部用代码重新画，配乐脚本里是原创示例乐谱（只保留拆解方法，不保留对原曲的转录）；仓库里不含原片的帧、截图或音频文件。想看原作请去他的 X。
-- 解说语法卡里拆解过的频道和资料（Kurzgesagt、Vox、3Blue1Brown、RSA Animate、TheOdd1sOut 等）都在各张卡的「一手参考」里给了链接，仓库只记测量出来的参数，不含他们的画面。
-- 字体都是 SIL OFL 1.1 开源字体，清单和版权见 `scripts/engine/lib/fonts/LICENSES.md`。
+During the process, I told it: “We're not just recreating this. I need you to learn from it.” The skill therefore records both the code and the practices that proved useful (`references/07-正面经验.md`), along with each style's pitfalls and limitations. Later, four groups of agents, given only the skill, built 20 styles it had not seen before. Their reusable components became a shared library. We added eight YouTube explainer animation grammars and connected them to my narrated-video pipeline. Finally, I used the same tools to make *Huashu Walks Through Famous Paintings*: 23 styles over 2 minutes 8 seconds, walking from caves to 2026. Its skeleton and three sample worlds are included here.
 
 ---
 
-## 关于作者
+## Acknowledgments
+
+- **Tak ([@cherry_mx_reds](https://x.com/cherry_mx_reds))** and his *Art History Speedrun* inspired this skill. The scene compositions for 16 art eras and the girl-and-cat journey follow the original's ideas. Every image here is redrawn in code. The music scripts contain original example scores; the repository retains the breakdown method, not a transcription of the original music. It includes no frames, screenshots, or audio files from the original film. Visit his X account to see the original.
+- The channels and sources studied in the explainer grammar cards—Kurzgesagt, Vox, 3Blue1Brown, RSA Animate, TheOdd1sOut, and others—are linked under each card's primary references. The repository records measured parameters, not their footage.
+- Fonts are open-source under SIL OFL 1.1. See the inventory and copyright notices in `scripts/engine/lib/fonts/LICENSES.md`.
+
+---
+
+## About the author
 
 | | |
 |:---|:---|
-| 🌐 官网 | [bookai.top](https://bookai.top) · [huasheng.ai](https://www.huasheng.ai) |
+| 🌐 Websites | [bookai.top](https://bookai.top) · [huasheng.ai](https://www.huasheng.ai) |
 | 𝕏 Twitter | [@AlchainHust](https://x.com/AlchainHust) |
-| 📺 B站 | [花叔v](https://space.bilibili.com/14097567) |
+| 📺 Bilibili | [花叔v](https://space.bilibili.com/14097567) |
 | ▶️ YouTube | [@Alchain](https://www.youtube.com/@Alchain) |
-| 📕 小红书 | [花叔](https://www.xiaohongshu.com/user/profile/5abc6f17e8ac2b109179dfdf) |
-| 💬 公众号 | 微信搜「花叔」 |
+| 📕 Xiaohongshu | [花叔](https://www.xiaohongshu.com/user/profile/5abc6f17e8ac2b109179dfdf) |
+| 💬 WeChat public account | Search for “花叔” in WeChat |
 
-## 许可证
+## License
 
-代码和文档：MIT。随便用，随便改，随便造。
+Code and documentation: MIT. Use, modify, and build on them freely.
 
-例外：笔顺衍生数据`reference_films/spacex/spacex_wb/assets/strokes.js`沿用Arphic Public License（原文随文件附带）；`scripts/engine/lib/fonts/` 里的字体沿用各自的 OFL 许可；花叔的卡通形象与角色帧（`scripts/engine/demos/_shared/hero/`、`scripts/engine/demos/long_scroll/frames/`、`assets/角色/`）以及总览图、示范视频中包含的同一形象，只用于本 skill 的示范，不随 MIT 授权用于其他用途。
+Exceptions: the derived stroke-order data in `scripts/engine/reference_films/spacex/spacex_wb/assets/strokes.js` retains the Arphic Public License, whose text accompanies the file. Fonts in `scripts/engine/lib/fonts/` retain their respective OFL licenses. Huashu's cartoon likeness and character frames (`scripts/engine/demos/_shared/hero/`, `scripts/engine/demos/long_scroll/frames/`, and `assets/角色/`), including the same likeness in overview images and demo videos, are provided only for this skill's demonstrations and are not licensed for other uses under MIT.
 
-Clawd 是 Anthropic 的 Claude Code 吉祥物，形象权利归 Anthropic；《Clawd 博物馆奇妙夜》是非官方的同人示范，与 Anthropic 无关，GIF 与成片同样不随 MIT 授权。片中画作来自大都会艺术博物馆开放获取（CC0）。
+Clawd is Anthropic's Claude Code mascot, and the rights to its likeness belong to Anthropic. *Clawd: Night at the Museum* is an unofficial fan demo, not affiliated with Anthropic. Its GIFs and full film are also excluded from the MIT license. The paintings in the film come from The Met's Open Access collection (CC0).
 
 ---
 
 <div align="center">
 
-**[女娲](https://github.com/alchaincyf/nuwa-skill)** 造 Skill。**[达尔文](https://github.com/alchaincyf/darwin-skill)** 让 Skill 进化。**艺术动画** 让画动起来。
+**[Nuwa](https://github.com/alchaincyf/nuwa-skill)** creates skills. **[Darwin](https://github.com/alchaincyf/darwin-skill)** helps skills evolve. **Art in Motion** makes paintings move.
 
 MIT License © [花叔 Huashu](https://github.com/alchaincyf)
 
@@ -201,41 +206,31 @@ MIT License © [花叔 Huashu](https://github.com/alchaincyf)
 ---
 
 <div align="center">
-<sub>作者的其他项目 · also by 花叔</sub>
+<sub>More projects by Huashu</sub>
 
-[![FanBox · Coding Agent 的驾驶舱](https://raw.githubusercontent.com/alchaincyf/fanbox/master/assets/promo-banner.jpg)](https://github.com/alchaincyf/fanbox)
+[![FanBox · A cockpit for coding agents](https://raw.githubusercontent.com/alchaincyf/fanbox/master/assets/promo-banner.jpg)](https://github.com/alchaincyf/fanbox)
 
 </div>
 
 ---
 
-## English
+## Optional media capabilities
 
-**News (2026-10):** [Open Design](https://github.com/nexu-io/open-design), an open-source AI design workspace from nexu-io, lists huashu-art-motion as a design source in its [motion-design skill](https://github.com/nexu-io/open-design/blob/main/skills/motion-design/SOURCES.md) and includes an adapted copy at [skills/huashu-art-motion](https://github.com/nexu-io/open-design/tree/main/skills/huashu-art-motion), with the MIT license and upstream link kept. We're glad to see this approach to art animation used in another open-source project, and thank the Open Design team. More projects, feedback and contributions are welcome.
+Basic code animation requires no voice or image-generation account. Reuse existing assets first; when generation is needed, use the user's chosen provider and the tools available in the current environment. Voice options include macOS system voices and your own voice clone on Volcengine. Image options include importing existing files and bridging to the current agent's image or MCP tools.
 
-**huashu-art-motion** is an agent skill for making animation with code, where the paintings actually move. It ships 36 art-style recipes (cave painting, Egyptian murals, Van Gogh, Klimt, Bauhaus, Kirby comics, 8-bit, vaporwave, Shinkai and more), with 35 Canvas scenes plus a standalone SVG Rick & Morty-style example; 8 explainer-video grammars (Kurzgesagt, Vox, whiteboard, storytime, kinetic type, 3Blue1Brown, keynote UI, finance charts) with demo films and parameterized clips you drive with a JSON spec, frame-accurate and in landscape, portrait or alpha; a long-scroll skeleton where a character walks left to right through one painting after another (3 sample worlds included); plus a breakdown script that maps a reference animation into cuts, beat grid and motion heatmaps, and a QA script that measures stability, cost per frame, motion and smoothness.
+- [Voice and private configuration](references/capabilities.md): configure only when needed, or skip it; the legacy `koubo` entry point remains compatible.
+- [Image-tool integration](references/images.md): create a plan first, let the agent call the tools, then validate and collect the assets.
+- [Compatibility and validation scope](references/compatibility.md): installation and reinstallation passed for all three supported agents—Claude Code, Codex, and Kimi. Live regression passed in Codex; Claude Code and Kimi live regression remains blocked by test-account conditions and needs further validation.
+- [Maintenance, extensions, and releases](CONTRIBUTING.md): public defaults stay separate from private configuration, upgrades preserve personal choices, and release checks inspect the actual Git objects being published.
 
-It started as a code-only recreation of Tak's ([@cherry_mx_reds](https://x.com/cherry_mx_reds/status/2106095190285144331)) 15-second *Art History Speedrun*. The scene layouts and the girl-and-cat premise follow his original; every frame here is redrawn in code, and no frames, screenshots or audio from the original are included.
+Start with `python scripts/capabilities.py status --explain`. New capabilities are unselected and unauthorized by default. Finding a key or a tool does not imply permission to spend. A standalone image API executor remains an optional future extension; the skill does not switch providers automatically.
 
-Install: `npx skills add alchaincyf/huashu-art-motion`. Requires uv, ffmpeg and Playwright Chromium. The skill content is in Chinese. The ninth grammar, presenter-led explainers, ships as a reference implementation and requires your own character assets. Full-narration examples are code snapshots, not ready-to-render projects. Code and docs are MIT; the bundled stroke medians retain the Arphic Public License; bundled fonts keep their SIL OFL licenses; the Huashu character artwork, including its appearance in overview images and demo videos, is for demo use only. Clawd is Anthropic's Claude Code mascot; the *Clawd: Night at the Museum* clips are an unofficial fan demo, not affiliated with Anthropic and not covered by MIT. Paintings in it are The Met Open Access (CC0) images redrawn in code.
+## Thanks for the feedback
 
-## 可选媒体能力
+Thanks to [@ismilewolf-eng](https://github.com/ismilewolf-eng) ([PR #1](https://github.com/alchaincyf/huashu-art-motion/pull/1)) and [@noahark](https://github.com/noahark) ([PR #2](https://github.com/alchaincyf/huashu-art-motion/pull/2)) for proposed fixes and validation of concurrent-loading failures on Windows; [@nctt777-hue](https://github.com/nctt777-hue) ([Issue #3](https://github.com/alchaincyf/huashu-art-motion/issues/3)) for detailed reproductions, controlled experiments, and retesting; and [@GFXfly](https://github.com/GFXfly) for additional macOS troubleshooting feedback. Their reports helped fix concurrent loading in the local servers used for rendering and QA.
 
-基础代码动画不需要语音或图片账号。有素材先沿用；需要生成时，按用户选择和当前环境调用。语音支持macOS系统声音和自己的火山复刻音色；图片支持现有文件导入和当前Agent/MCP工具桥接。
+## Style 36: Rick & Morty
 
-- [语音与私人配置](references/capabilities.md)：按需配置、可跳过，旧koubo入口兼容。
-- [图片工具接入](references/images.md)：先生成计划，由Agent调用工具，再验收并收纳素材。
-- [兼容性与验证范围](references/compatibility.md)：三家安装重装通过；Codex在线回归通过，Claude Code/Kimi在线回归受测试账户条件阻塞，待补验。
-- [维护、扩展与发布](CONTRIBUTING.md)：公共默认与私人配置分离，升级不覆盖个人选择，发布检查覆盖实际待发Git对象。
+A [recipe](references/风格配方/37_rick_morty.md) and [standalone SVG example](scripts/engine/reference_films/rick_morty/index.html) add offline playback, deterministic seeking, gaze/blink/sip/jump controls, and frame-by-frame video export. Internal ID: 37_rick_morty; 36_picasso_blue is already used. The historical 35-frame overview and Canvas gallery do not include this SVG example. Download the folder and open index.html locally; see the recipe for rendering commands.
 
-先运行`python scripts/capabilities.py status --explain`。新增能力默认未选择、未授权；不能从检测到Key或工具推断允许消费。独立图片API执行器为后续可选扩展，不会自动切换供应商。
-
-## 感谢反馈
-
-感谢[@ismilewolf-eng](https://github.com/ismilewolf-eng)（[PR#1](https://github.com/alchaincyf/huashu-art-motion/pull/1)）、[@noahark](https://github.com/noahark)（[PR#2](https://github.com/alchaincyf/huashu-art-motion/pull/2)）提供Windows并发加载故障的修复建议与验证，[@nctt777-hue](https://github.com/nctt777-hue)（[Issue#3](https://github.com/alchaincyf/huashu-art-motion/issues/3)）提供详细的复现、对照实验与复测，以及[@GFXfly](https://github.com/GFXfly)补充macOS排查反馈。这些反馈帮助我们修复了渲染与QA本地服务的并发加载问题。
-
-## 第36种：Rick & Morty风格
-
-新增[风格配方](references/风格配方/37_rick_morty.md)与[可复制示例](scripts/engine/reference_films/rick_morty/index.html)：离线预览、拖时间、可控目光/眨眼/端杯/猫跳动和逐帧视频导出。内部ID是37_rick_morty（36_picasso_blue已占用）。这是独立SVG管线；上方35格历史总览和Canvas gallery不包含本例。下载后打开示例HTML即可预览，导出命令见配方。
-
-**花叔的其他作品**：[Bird Album 鸟类图鉴](https://birdalbum.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=footer-huashu-art-motion)，世界上每一种鸟一张插画 · [Sea Album 海洋生物图鉴](https://seaalbum.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=footer-huashu-art-motion)，按颜色和类别认海洋生物 · [全部作品](https://www.huasheng.ai/works/?utm_source=github&utm_medium=readme&utm_campaign=footer-huashu-art-motion)
+**More from Huashu:** [Bird Album](https://birdalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=footer-huashu-art-motion), an illustration of every bird species · [Sea Album](https://seaalbum.com/en/?utm_source=github&utm_medium=readme&utm_campaign=footer-huashu-art-motion), sea creatures by color and type · [All projects](https://www.huasheng.ai/works/?utm_source=github&utm_medium=readme&utm_campaign=footer-huashu-art-motion)

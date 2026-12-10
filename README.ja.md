@@ -1,6 +1,6 @@
 <div align="center">
 
-[简体中文](README.md) | [English](README.en.md) | [Bahasa Indonesia](README.id.md) | **日本語**
+[English](README.md) | [简体中文](README.zh-CN.md) | [Bahasa Indonesia](README.id.md) | **日本語**
 
 <img src="assets/showcase/hero.png" alt="huashu-art-motion フィルムギャラリー：35種類のアートスタイルと9種類の解説アニメーション文法" width="100%" />
 

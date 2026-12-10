@@ -1,6 +1,6 @@
 <div align="center">
 
-[简体中文](README.md) | [English](README.en.md) | **Bahasa Indonesia** | [日本語](README.ja.md)
+[English](README.md) | [简体中文](README.zh-CN.md) | **Bahasa Indonesia** | [日本語](README.ja.md)
 
 <img src="assets/showcase/hero.png" alt="Galeri film huashu-art-motion: 35 gaya seni, 9 tata bahasa video penjelasan" width="100%" />
 
@@ -207,7 +207,7 @@ MIT License © [花叔 Huashu](https://github.com/alchaincyf)
 
 ## Ringkasan bahasa Inggris
 
-Bagian ini sudah berbahasa Inggris di [README.en.md](README.en.md) dan tidak diterjemahkan ulang.
+Bagian ini sudah berbahasa Inggris di [README.md](README.md) dan tidak diterjemahkan ulang.
 
 ## Kemampuan media opsional
 
