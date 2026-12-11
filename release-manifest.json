@@ -11,7 +11,7 @@
     "README.ja.md": "156d861c44329094d8eec6456f75747213421cdf57bb8ebdce93cbce1a2e6ffd",
     "README.md": "076f7f3573e39a4ac19030659a90458bdfa0cbfad4685f0bd8f493ff0596c79e",
     "README.zh-CN.md": "212e96464f6a024ec899f13285c7eb9ae8c989f3c718b623314e00de245d9ff3",
-    "SKILL.md": "6742107724e234436c39b690eae2f54cf986825634de2b69053f419e99faa48d",
+    "SKILL.md": "0865cc273c82b91b9df75c2388ef590feb3b89f4d33be5abd33a597589824ac2",
     "assets/showcase/clawd-clips.md": "e986e40a1a8bfccdcf745a3afad0c5c40889f4263eaa6afaedd089dea23cd7fb",
     "assets/showcase/clawd-dawn.gif": "5d512f5c2949c9576a03c970d646175a9f2755877010b359cc9282445944f252",
     "assets/showcase/clawd-trex.gif": "6e3355bc8a9d8378bf2e23ca6a9b6601293c5638ea3d5db3fb164fc4826377f0",
@@ -63,7 +63,7 @@
     "references/15-跨场景风格提炼.md": "377920a1eb20da5d90bfd7af3f31fc2183b193cac2558d3f828afbf6bc5ad645",
     "references/16-风格演示95分协议.md": "bfb400c87ec844fb04450b453c502c47455c5b4b90cf9e2800283886d7ee61ea",
     "references/18-媒介层与角色入画.md": "b0f0411c33d506ce8a932295150e49204c20cc5bfb36163fd0122beb093bff4d",
-    "references/about-author.md": "e13a14ee26c0946f837da353db8ddf2245733989683ad294928d52a49ffba27f",
+    "references/about-author.md": "0f7efe83207cdb304fd0cdce6eca805e37feb6a964bff75677f2f8ef0dffb29f",
     "references/capabilities.md": "8d0577a8128d661711a3ca26f1b60a1e3d06cc5b6191b7007326dccd0e35d2ed",
     "references/compatibility.md": "c5665580fab722a3ed784a71f5cca725fc56cebf8c8c3ad66219b24b6b97bb0e",
     "references/images.md": "313bee677064eb46ee13c88c74effeecdb536579d7e8a25e23ddf9a2a06357e3",
@@ -505,7 +505,7 @@
     "scripts/key_split.py": "889759cd6b5353b4d48d34faf3878682890e06ca79887c9ade9be401b7359f86",
     "scripts/koubo.py": "7837507e6bf02b20f8aa63efdc881c8de0d5de775b4bf31a1040bd3824348494",
     "scripts/qa.py": "b243900f0b91c246a297b81509b801c35b2b83c6f9a62b7adb68e3b217c34ee0",
-    "scripts/storyboard_lint.py": "fadf90d645d45d9584f635a6bb908eddbfa55d5422d615f09efecddae3003d73",
+    "scripts/storyboard_lint.py": "562979586bb66de54f2063ef1169743cec0d43bed045a0f07c92c6a901112d59",
     "scripts/subzone_gate.py": "8641a3b1b38ac28c1562e454a0e370f36a73d1a0c79cddf36175c7444a9c1598",
     "scripts/voice_review.py": "c7c546079ae4d25682a1f2794fda2fed08206ab2bd708875bfe480ac0b4098b2",
     "tests/fixtures/y4_storytime_test_frames.json": "97fe2a512d57afb456dfddd261eefba89731c25f7af0b38383ff70ad6adf8b61",
@@ -519,7 +519,7 @@
     "tests/test_local_server.py": "b775a60c86c4a0914d67c4cfb7cb37256a447db700bfdba146a2db3704ea83ff",
     "tests/test_portrait_stage_centers.cjs": "17a63648a9fb9faa86f8607cbf242e1015e9a407c4b031656ad549f50c3cac4d",
     "tests/test_release.py": "a190d8825e23f6204263f3d00d6728bf709586bc178c980d53244a82ef198b41",
-    "tests/test_storyboard_lint.py": "fa22b169d3766852171d3b401366797464e2dd5375bac486f5e1e824cc886096",
+    "tests/test_storyboard_lint.py": "e031bc26ba8c73f1b0de1972373a15458d2970a23edd98478fd6bfd0d18d5355",
     "tests/test_voice_review.py": "044576ad2b4d73dd745cbc63336bc7780a08fe5df566dcf69ada2f4a4136db99"
   }
 }
