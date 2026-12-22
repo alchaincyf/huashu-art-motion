@@ -18,6 +18,8 @@ npx skills add alchaincyf/huashu-art-motion
 
 </div>
 
+> **One source**: install only from `alchaincyf/huashu-art-motion` on GitHub. Skills with the same name under other accounts are not published by me, and I have not reviewed them.
+
 > 🌐 **Guide, Examples & Quick Install**: [English Guide →](https://www.huasheng.ai/en/skills/huashu-art-motion/?utm_source=github&utm_medium=readme&utm_campaign=huashu-art-motion) | [中文指南 →](https://www.huasheng.ai/skills/huashu-art-motion/?utm_source=github&utm_medium=readme&utm_campaign=huashu-art-motion)
 
 The skill instructions and most reference documents are in Chinese. This README provides an English guide; it does not translate the installed skill itself.

@@ -18,6 +18,8 @@ npx skills add alchaincyf/huashu-art-motion
 
 </div>
 
+> **Satu sumber**: pasang hanya dari `alchaincyf/huashu-art-motion` di GitHub. Skill dengan nama yang sama di akun lain bukan terbitan saya, dan saya belum memeriksanya.
+
 ## Kabar terbaru
 
 - 2026-10: [motion-design skill](https://github.com/nexu-io/open-design/blob/main/skills/motion-design/SOURCES.md) milik [Open Design](https://github.com/nexu-io/open-design) (ruang kerja desain AI sumber terbuka buatan nexu-io) mencantumkan huashu-art-motion sebagai salah satu sumber desain, dan memuat salinan adaptasi di [skills/huashu-art-motion](https://github.com/nexu-io/open-design/tree/main/skills/huashu-art-motion) dengan lisensi MIT dan tautan ke sumber aslinya tetap dipertahankan. Senang melihat cara membuat animasi seni ini dipakai proyek sumber terbuka lain; terima kasih kepada tim Open Design. Proyek lain yang ingin memakai, memberi masukan, atau berkontribusi sangat kami sambut.

@@ -18,6 +18,8 @@ npx skills add alchaincyf/huashu-art-motion
 
 </div>
 
+> **配布元はここだけ**：GitHubの`alchaincyf/huashu-art-motion`からのみインストールしてください。ほかのアカウントにある同名のskillは私が公開したものではなく、内容も確認していません。
+
 スキルの指示書とほとんどのリファレンスドキュメントは中国語で書かれています。この README は日本語のガイドであり、インストールされるスキル自体を翻訳するものではありません。
 
 ## ニュース

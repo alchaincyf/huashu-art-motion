@@ -18,6 +18,8 @@ npx skills add alchaincyf/huashu-art-motion
 
 </div>
 
+> **唯一来源**：只认GitHub上的`alchaincyf/huashu-art-motion`。其他账号下的同名skill不是我发布的，内容我没有核对过。
+
 > 🌐 **图文指南 & 安装速查**：[中文指南 →](https://www.huasheng.ai/skills/huashu-art-motion/?utm_source=github&utm_medium=readme&utm_campaign=huashu-art-motion) ｜ [English Guide →](https://www.huasheng.ai/en/skills/huashu-art-motion/?utm_source=github&utm_medium=readme&utm_campaign=huashu-art-motion)
 >
 > 🔧 **没装过 Claude Code、不会开终端？** 先看 [CoderWithAI 的第1关：装好工具](https://www.coderwithai.top/start/setup?utm_source=github&utm_medium=readme&utm_campaign=huashu-art-motion)；安装时报错，把报错贴进 [报错急救](https://www.coderwithai.top/fix?utm_source=github&utm_medium=readme&utm_campaign=huashu-art-motion) 看人话解释。
