@@ -1,6 +1,6 @@
 <div align="center">
 
-**English** | [简体中文](README.zh-CN.md) | [Bahasa Indonesia](README.id.md) | [日本語](README.ja.md)
+**English** | [简体中文](README.zh-CN.md) | [Bahasa Indonesia](README.id.md) | [日本語](README.ja.md) | [ไทย](README.th.md)
 
 <img src="assets/showcase/hero.png" alt="huashu-art-motion film gallery: 35 art styles and 9 explainer animation grammars" width="100%" />
 

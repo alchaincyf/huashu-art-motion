@@ -1,6 +1,6 @@
 <div align="center">
 
-[English](README.md) | [简体中文](README.zh-CN.md) | **Bahasa Indonesia** | [日本語](README.ja.md)
+[English](README.md) | [简体中文](README.zh-CN.md) | **Bahasa Indonesia** | [日本語](README.ja.md) | [ไทย](README.th.md)
 
 <img src="assets/showcase/hero.png" alt="Galeri film huashu-art-motion: 35 gaya seni, 9 tata bahasa video penjelasan" width="100%" />
 
