@@ -1,6 +1,6 @@
 <div align="center">
 
-[English](README.md) | **简体中文** | [Bahasa Indonesia](README.id.md) | [日本語](README.ja.md)
+[English](README.md) | **简体中文** | [Bahasa Indonesia](README.id.md) | [日本語](README.ja.md) | [ไทย](README.th.md)
 
 <img src="assets/showcase/hero.png" alt="huashu-art-motion电影画廊：35种艺术风格，9种解说语法" width="100%" />
 
